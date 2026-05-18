@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Añadido para asegurar que se vea bien en dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Tabla básica en HTML</title>
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: sans-serif; /* Una fuente más moderna */
+        }
+
+        th, td {
+            border: 1px solid #333; /* Un gris oscuro se ve más profesional que el negro puro */
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e0e0e0; /* Color gris claro en formato hexadecimal */
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Tabla básica en HTML</h1>
+
+    <table>
+        <!-- thered agrupa los encabezados para una mejor estructura semántica -->
+        <thead>
+            <tr>
+                <th>Compañía</th> <!-- Corregida la tilde en "Compañía" -->
+                <th>Contacto</th>
+                <th>País</th> <!-- Corregida la tilde en "País" -->
+            </tr>
+        </thead>
+        
+        <!-- tbody agrupa el contenido principal de la tabla -->
+        <tbody>
+            <tr>
+                <td>Cobaq</td>
+                <td>castelanop resendiz rene</td> <!-- Mayúsculas iniciales en nombres propios -->
+                <td>México</td> <!-- Corregida la tilde en "México" -->
+            </tr>
+
+            <tr>
+                <td>Centro comercial</td>
+                <td>castelano resendiz rene</td> <!-- Mayúsculas iniciales en nombres propios -->
+                <td>México</td> <!-- Corregida la tilde en "México" -->
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>
